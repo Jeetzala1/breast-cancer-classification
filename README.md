@@ -1,22 +1,3 @@
-## Assessment Completion Checklist
-
-| Task | Implementation | Evidence |
-|---|---|---|
-| Task 1 - Data Exploration (15 marks) | Completed | [Training Output](training_output.txt), [Figures](figures/) |
-| Task 2 - Preprocessing (10 marks) | Completed | [Training Code](train.py) |
-| Task 3 - Model Development (15 marks) | Completed | [Model Comparison](figures/model_comparison.png), [Metrics](metrics.json) |
-| Task 4 - Evaluation (15 marks) | Completed | [Confusion Matrix](figures/confusion_matrix.png), [Metrics](metrics.json) |
-| Task 5 - Inference (10 marks) | Implemented | [Prediction Script](predict.py), [Saved Model](model.joblib), [Example Input](example_input.json) |
-| Task 6 - Documentation (5 marks) | Completed | [Dependencies](requirements.txt), README |
-| Special Reasoning Question | Completed | See error analysis section below |
-| FastAPI Bonus (5 marks) | Successfully tested locally | [API Code](app.py), [API Screenshot](screenshots/fastapi_success.png) |
-
-All six mandatory tasks and the optional FastAPI endpoint
-have been implemented.
-
-Training, prediction and successful HTTP 200 API responses
-have been reproduced locally.
-
 
 # Breast Cancer Classification — Set A
 
