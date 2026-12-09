@@ -1,0 +1,11 @@
+# Interview preparation
+- Why stratify? Preserve class proportions in training, test and CV folds.
+- Why scale? Logistic regression benefits from comparable feature scales. Trees split by ordering and generally do not need scaling.
+- Why Pipeline? Prevent leakage by fitting the scaler only on each training fold.
+- Why dummy? Establish a simple baseline; it misses all malignant cases here.
+- Why logistic regression? Highest training CV malignant recall among the three candidates.
+- What is malignant recall? Correctly detected malignant cases divided by all actual malignant cases: 41/42.
+- What is the most concerning error? A malignant case predicted benign; one occurred in the held-out test.
+- What is joblib? Serialization of the fitted preprocessing and model for reuse.
+- How to increase recall? Consider lowering the malignant probability threshold using training CV, accepting potentially more false alarms.
+- Is it clinically safe? No. External validation and clinical review are missing.

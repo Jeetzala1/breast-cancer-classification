@@ -1,0 +1,56 @@
+{
+  "cv": {
+    "Dummy": {
+      "accuracy": 0.6263736263736264,
+      "malignant_recall": 0.0,
+      "malignant_precision": 0.0,
+      "malignant_f1": 0.0
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9780219780219781,
+      "malignant_recall": 0.9647058823529411,
+      "malignant_precision": 0.9769747899159664,
+      "malignant_f1": 0.9703076003026379
+    },
+    "Random Forest": {
+      "accuracy": 0.9626373626373628,
+      "malignant_recall": 0.9529411764705881,
+      "malignant_precision": 0.9493362193362194,
+      "malignant_f1": 0.9503440275925674
+    }
+  },
+  "selected": "Logistic Regression",
+  "test": {
+    "accuracy": 0.9824561403508771,
+    "precision_malignant": 0.9761904761904762,
+    "recall_malignant": 0.9761904761904762,
+    "f1_malignant": 0.9761904761904762,
+    "missed_malignant": 1,
+    "benign_false_alarms": 1,
+    "confusion_matrix": [
+      [
+        41,
+        1
+      ],
+      [
+        1,
+        71
+      ]
+    ]
+  },
+  "train_size": 455,
+  "test_size": 114,
+  "training_class_counts": {
+    "1": 285,
+    "0": 170
+  },
+  "top_features": {
+    "worst concave points": 0.798175530778215,
+    "worst perimeter": 0.7833764203887496,
+    "mean concave points": 0.7799069500276932,
+    "worst radius": 0.7763900660798781,
+    "mean perimeter": 0.7451322406562289
+  },
+  "missing": 0,
+  "duplicates": 0
+}
